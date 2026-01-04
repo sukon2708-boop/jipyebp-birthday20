@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Spin the Wheel of Fun</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="shell center">
+      <h1>Spin the Wheel of Fun</h1>
+      <p class="subtle">Press spin and see what you get </p>
+
+      <div class="wheel-wrap">
+        <canvas id="wheel" width="600" height="600"></canvas>
+        
+
+        <div style="margin-top:10px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+          <button class="btn" id="spinBtn">Spin the Wheel</button>
+          <a class="btn secondary" href="menu.html">Go Back</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal center">
+      <h3>The result of the wheel is…</h3>
+      <p id="resultText" style="font-size:18px; font-weight:800; color:#c24a6f;"></p>
+      <div class="row">
+        <button class="btn" id="closeModalBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/wheel.js"></script>
+</body>
+</html>
